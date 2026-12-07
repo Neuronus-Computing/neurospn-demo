@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "chromium:manifest_version": 3,
+  "firefox:manifest_version": 2,
+  "version": "1.0.0",
+  "name": "Neuro SPN",
+  "description": "Chromium extension for Neuro SPN",
+  "icons": {
+    "16": "images/icons/icon16.png",
+    "32": "images/icons/icon32.png",
+    "48": "images/icons/icon48.png",
+    "64": "images/icons/icon48.png",
+    "128": "images/icons/icon128.png"
+  },
+  "chromium:action": {
+    "default_icon": {
+      "16": "images/icons/icon16.png",
+      "32": "images/icons/icon32.png",
+      "48": "images/icons/icon48.png",
+      "64": "images/icons/icon48.png",
+      "128": "images/icons/icon128.png"
+    },
+    "default_title": "Neuro SPN",
+    "default_popup": "popup/index.html"
+  },
+  "firefox:browser_action": {
+    "default_icon": {
+      "16": "images/icons/icon16.png",
+      "32": "images/icons/icon32.png",
+      "48": "images/icons/icon48.png",
+      "64": "images/icons/icon48.png",
+      "128": "images/icons/icon128.png"
+    },
+    "default_title": "Neuro SPN"
+  },
+  "chromium:permissions": ["storage", "proxy", "tabs", "activeTab", "scripting", "alarms", "nativeMessaging", "webRequest", "webRequestAuthProvider"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "chromium:service_worker": "background.ts",
+    "firefox:scripts": ["background.ts"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/content_script.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["content/fingerprint_overrides.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
