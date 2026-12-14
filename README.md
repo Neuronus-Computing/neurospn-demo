@@ -96,7 +96,7 @@ Your traffic also leaves the network **mixed with traffic from many other people
 
 ## Where the exits come from
 
-Exits are not a rented block of datacenter addresses. They are real home and mobile connections shared by people running **[NeuroNode](https://github.com/<!-- TODO org -->/neuronode)**. Operators are paid for the traffic that passes through their connection.
+Exits are not a rented block of datacenter addresses. They are real home and mobile connections shared by people running **[NeuroNode](https://github.com/Neuronus-Computing/neuronode-demo)**. Operators are paid for the traffic that passes through their connection.
 
 ```mermaid
 flowchart LR
