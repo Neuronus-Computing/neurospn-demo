@@ -1,5 +1,6 @@
 # NeuroSPN — Secure Private Network
-<img width="1525" height="760" alt="NeuroSPN" src="https://github.com/user-attachments/assets/f0fe2fb3-f9bd-4bef-b8c9-8805199bc778" />
+<img width="1525" height="760" alt="NeuroSPN" src="https://github.com/user-attachments/assets/dc1382ee-dd76-4f99-b1e5-87f33decc5fb" />
+
 
 **The NeuroSPN extension, built into NeuroBrowser — the private routing network of the Neuronus ecosystem.**
 
@@ -123,6 +124,7 @@ flowchart LR
 Because every exit is an ordinary consumer connection, traffic leaving NeuroSPN looks like normal home or mobile traffic, not like a known VPN range.
 
 ## Choosing your exit
+<img width="1498" height="562" alt="Browse Without a Trail 1" src="https://github.com/user-attachments/assets/66659d22-6feb-451b-8fd4-2116aa9edafc" />
 
 You pick the country and the type of connection. Your device picks the exact servers. Our servers never learn what you chose.
 
