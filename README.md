@@ -293,7 +293,7 @@ neurospn/
 
 ## Related projects
 
-- **[NeuroNode](https://github.com/<!-- TODO org -->/neuronode)** — share your connection, earn NCNC, supply exits to NeuroSPN
+- **[NeuroNode](https://github.com/Neuronus-Computing/neuronode-demo)** — share your connection, earn NCNC, supply exits to NeuroSPN
 - **[Neuronus Computing](https://neuronus.net/)** — the full ecosystem
 
 ## Security
